@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9CA3AF"/></marker></defs>
+<rect x="8" y="34" width="165" height="120" rx="16" fill="#EEF2FF" stroke="#6366F1" stroke-width="2"/>
+<circle cx="90.5" cy="34" r="15" fill="#6366F1"/><text x="90.5" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="90.5" y="84" text-anchor="middle" font-size="26">🗣️</text>
+<text x="90.5" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="#1E1B4B">Talk to</text>
+<text x="90.5" y="134" text-anchor="middle" font-size="14" font-weight="600" fill="#1E1B4B">stakeholders</text>
+<line x1="179" y1="94.0" x2="207" y2="94.0" stroke="#9CA3AF" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="213" y="34" width="165" height="120" rx="16" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2"/>
+<circle cx="295.5" cy="34" r="15" fill="#0EA5E9"/><text x="295.5" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="295.5" y="84" text-anchor="middle" font-size="26">🔍</text>
+<text x="295.5" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="#0C4A6E">Find real security</text>
+<text x="295.5" y="134" text-anchor="middle" font-size="14" font-weight="600" fill="#0C4A6E">situations</text>
+<line x1="384" y1="94.0" x2="412" y2="94.0" stroke="#9CA3AF" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="418" y="34" width="165" height="120" rx="16" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<circle cx="500.5" cy="34" r="15" fill="#10B981"/><text x="500.5" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="500.5" y="84" text-anchor="middle" font-size="26">✍️</text>
+<text x="500.5" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="#064E3B">Write practical</text>
+<text x="500.5" y="134" text-anchor="middle" font-size="14" font-weight="600" fill="#064E3B">“what to do” modules</text>
+<line x1="589" y1="94.0" x2="617" y2="94.0" stroke="#9CA3AF" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="623" y="34" width="165" height="120" rx="16" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<circle cx="705.5" cy="34" r="15" fill="#F59E0B"/><text x="705.5" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4</text>
+<text x="705.5" y="84" text-anchor="middle" font-size="26">🎨</text>
+<text x="705.5" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="#78350F">Apply brand</text>
+<text x="705.5" y="134" text-anchor="middle" font-size="14" font-weight="600" fill="#78350F">guidelines</text>
+<line x1="794" y1="94.0" x2="822" y2="94.0" stroke="#9CA3AF" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="828" y="34" width="165" height="120" rx="16" fill="#FCE7F3" stroke="#EC4899" stroke-width="2"/>
+<circle cx="910.5" cy="34" r="15" fill="#EC4899"/><text x="910.5" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">5</text>
+<text x="910.5" y="84" text-anchor="middle" font-size="26">🎬</text>
+<text x="910.5" y="114" text-anchor="middle" font-size="14" font-weight="600" fill="#831843">Publish as short</text>
+<text x="910.5" y="134" text-anchor="middle" font-size="14" font-weight="600" fill="#831843">videos with captions</text>
+</svg>

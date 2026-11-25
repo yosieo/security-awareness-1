@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect x="1" y="1" width="440" height="328" rx="20" fill="#FEF2F2" stroke="#F87171" stroke-width="2"/>
+<text x="36" y="56" font-size="24" font-weight="800" fill="#B91C1C">❌ Before</text>
+<text x="36" y="84" font-size="15" fill="#7F1D1D">Old click-through course</text>
+<g font-size="17" fill="#374151">
+<text x="36" y="134">🖱️  Clicked through just to get it done</text>
+<text x="36" y="174">🙈  No view of what people understood</text>
+<text x="36" y="214">📨  Reminders sent by hand</text>
+<text x="36" y="254">📄  Generic, not our everyday work</text>
+<text x="36" y="294">🧱  Separate tool, unfamiliar UI</text></g>
+<g transform="translate(500,165)"><circle r="26" fill="#7C3AED"/><path d="M-10 0 H10 M3 -8 L11 0 L3 8" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="559" y="1" width="440" height="328" rx="20" fill="#ECFDF5" stroke="#34D399" stroke-width="2"/>
+<text x="594" y="56" font-size="24" font-weight="800" fill="#047857">✅ After</text>
+<text x="594" y="84" font-size="15" fill="#065F46">Interactive training app</text>
+<g font-size="17" fill="#374151">
+<text x="594" y="134">🎯  Practical, real-life scenarios</text>
+<text x="594" y="174">📊  Completion + awareness insights</text>
+<text x="594" y="214">🔔  Automated reminders</text>
+<text x="594" y="254">💡  Results guide the next round</text>
+<text x="594" y="294">🏠  Lives in a platform people know</text></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="280" viewBox="0 0 420 280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect x="1" y="1" width="418" height="278" rx="18" fill="#FCE7F3" stroke="#EC4899" stroke-width="2"/>
+<path d="M124 24 H372 Q400 24 400 52 V162 Q400 190 372 190 H174 L134 222 V190 H122 Q96 190 96 164 V52 Q96 24 124 24 Z" fill="#fff" stroke="#EC4899" stroke-width="2.5" stroke-linejoin="round"/>
+<text text-anchor="middle" font-size="13.5" fill="#1F2937"><tspan x="248.0" y="112.0">It was a nice app you built!</tspan></text>
+<clipPath id="av"><circle cx="56" cy="234" r="32"/></clipPath><circle cx="56" cy="234" r="32" fill="#fff" stroke="#EC4899" stroke-width="2"/><g clip-path="url(#av)"><path d="M32 274 Q32 246 56 246 Q80 246 80 274Z" fill="#EC4899"/><rect x="52" y="236" width="8" height="12" fill="#C68642"/><circle cx="56" cy="228" r="13" fill="#C68642"/><path d="M42 223 Q42 204 56 204 Q70 204 70 223 Z" fill="#EC4899"/><rect x="41" y="220" width="30" height="5" rx="2.5" fill="#fff" opacity="0.7"/><circle cx="56" cy="202" r="4" fill="#EC4899"/><circle cx="51.5" cy="229" r="1.6" fill="#1F2937"/><circle cx="60.5" cy="229" r="1.6" fill="#1F2937"/><path d="M52 235 Q56 239 60 235" stroke="#1F2937" stroke-width="1.5" fill="none" stroke-linecap="round"/></g>
+<text x="134" y="256" font-size="13" font-weight="600" fill="#EC4899">— Employee feedback</text>
+</svg>

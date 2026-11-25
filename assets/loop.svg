@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="640" viewBox="0 0 760 640" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9CA3AF"/></marker>
+<marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#EC4899"/></marker></defs>
+<path d="M275 112 V182" fill="none" stroke="#9CA3AF" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M140 272 V522" fill="none" stroke="#9CA3AF" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M240 528 V278" fill="none" stroke="#EC4899" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#p)"/>
+<text x="252" y="405" font-size="13" font-style="italic" fill="#BE185D">reminds</text>
+<path d="M322 230 H530 V342" fill="none" stroke="#9CA3AF" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M530 452 V522" fill="none" stroke="#9CA3AF" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M662 570 H720 V65 H498" fill="none" stroke="#9CA3AF" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="0" y="0" transform="translate(738 320) rotate(90)" text-anchor="middle" font-size="13" font-style="italic" fill="#6B7280">shapes the next round</text>
+<rect x="230" y="20" width="260" height="90" rx="16" fill="#EEF2FF" stroke="#6366F1" stroke-width="2"/><text x="260" y="74.0" text-anchor="middle" font-size="24">🎬</text><text x="374.0" y="61.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1E1B4B">Awareness content</text><text x="374.0" y="81.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1E1B4B">&amp; videos</text>
+<rect x="40" y="190" width="280" height="80" rx="16" fill="#E0F2FE" stroke="#0EA5E9" stroke-width="2"/><text x="70" y="239.0" text-anchor="middle" font-size="24">🧩</text><text x="194.0" y="226.0" text-anchor="middle" font-size="15" font-weight="600" fill="#0C4A6E">Training app</text><text x="194.0" y="246.0" text-anchor="middle" font-size="15" font-weight="600" fill="#0C4A6E">(question banks)</text>
+<rect x="400" y="350" width="260" height="100" rx="16" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="430" y="409.0" text-anchor="middle" font-size="24">📊</text><text x="544.0" y="386.0" text-anchor="middle" font-size="15" font-weight="600" fill="#064E3B">Completion reporting</text><text x="544.0" y="406.0" text-anchor="middle" font-size="15" font-weight="600" fill="#064E3B">&amp; awareness</text><text x="544.0" y="426.0" text-anchor="middle" font-size="15" font-weight="600" fill="#064E3B">insights</text>
+<rect x="40" y="530" width="260" height="80" rx="16" fill="#FCE7F3" stroke="#EC4899" stroke-width="2"/><text x="70" y="579.0" text-anchor="middle" font-size="24">🔔</text><text x="184.0" y="566.0" text-anchor="middle" font-size="15" font-weight="600" fill="#831843">Automated</text><text x="184.0" y="586.0" text-anchor="middle" font-size="15" font-weight="600" fill="#831843">notifications</text>
+<rect x="400" y="530" width="260" height="80" rx="16" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="430" y="579.0" text-anchor="middle" font-size="24">💡</text><text x="544.0" y="576.0" text-anchor="middle" font-size="15" font-weight="600" fill="#78350F">Recommendations</text>
+</svg>
